@@ -14,12 +14,12 @@ Free Try utilities process on your device after the page loads. Files, pastes, a
 
 ## Try family
 
-| Product | Job | Official site |
+| Product | Official site | GitHub brand page |
 |---|---|---|
-| **TryQuickImg** | Convert, compress, resize & crop images | [tryquickimg.com](https://tryquickimg.com/) |
-| **TryDevSnip** | JSON, cron, timestamps & developer paste tools | [trydevsnip.com](https://trydevsnip.com/) |
-| **TryCalculatingNow** | GPA, grades, finance & unit calculators | [trycalculatingnow.com](https://trycalculatingnow.com/) |
-| **TryTokka** | AI API spend alerts (Scout) | [trytokka.com](https://trytokka.com/) |
+| **TryQuickImg** | [tryquickimg.com](https://tryquickimg.com/) | [acsavenhq/tryquickimg](https://github.com/acsavenhq/tryquickimg) |
+| **TryDevSnip** | [trydevsnip.com](https://trydevsnip.com/) | [acsavenhq/trydevsnip](https://github.com/acsavenhq/trydevsnip) |
+| **TryCalculatingNow** | [trycalculatingnow.com](https://trycalculatingnow.com/) | [acsavenhq/trycalculatingnow](https://github.com/acsavenhq/trycalculatingnow) |
+| **TryTokka** | [trytokka.com](https://trytokka.com/) | [acsavenhq/trytokka](https://github.com/acsavenhq/trytokka) · product org [trytokka/trytokka](https://github.com/trytokka/trytokka) |
 
 Prefer the **.com** product URLs when you share a utility. [acsaven.pages.dev](https://acsaven.pages.dev/) is brand context — studio story, explainers, and parent citations — not the workshop.
 
@@ -38,3 +38,4 @@ Prefer the **.com** product URLs when you share a utility. [acsaven.pages.dev](h
 - Instagram: [@acsavenhq](https://www.instagram.com/acsavenhq/)
 - Threads: [@acsavenhq](https://www.threads.net/@acsavenhq)
 - Reddit: [u/acsavenhq](https://www.reddit.com/user/acsavenhq)
+- GitHub org: [acsavenhq](https://github.com/acsavenhq)
