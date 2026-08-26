@@ -22,6 +22,23 @@ We’re an independent software studio founded by **Samson PG**. We build privac
 
 Prefer the **.com** product URLs when you share a utility. [acsaven.com](https://acsaven.com/) is brand context — studio story and parent citations — not the workshop.
 
+## Lab
+
+Not a Try utility — a demo built to be checked rather than believed.
+
+**[llm-docs-lab](https://llmdocs.acsaven.com/)** answers questions about LLM provider pricing
+and rate limits from a **fixed snapshot of seven documentation pages**, never the live web.
+Every claim carries a numbered citation and the date that page was retrieved, and it will say
+it does not know: seven of the twenty evaluation questions are unanswerable on purpose,
+because the failure that matters is a plausible price arriving with a citation attached.
+
+The numbers are published rather than asserted — 100% recall@6, mean reciprocal rank 1.00,
+and 0 of 10 prompt-injection attacks landing across two channels — and they are
+[republished as a static page](https://samsonpg.github.io/static/llm-docs-lab/results/) that
+outlives the live demo, so the evidence survives the free allowance it runs on.
+
+Source and evaluation scripts: [acsavenhq/llm-docs-lab](https://github.com/acsavenhq/llm-docs-lab)
+
 ## Why this exists
 
 Uploading a file is a trust decision your brain treats like risk.  
