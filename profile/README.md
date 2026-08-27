@@ -24,7 +24,13 @@ Prefer the **.com** product URLs when you share a utility. [acsaven.com](https:/
 
 ## Lab
 
-Not a Try utility — a demo built to be checked rather than believed.
+Not Try utilities — demos and tools built to be checked rather than believed.
+
+**[Repo Mentor](https://repomentor.acsaven.com/)** turns an unfamiliar codebase into a teaching loop:
+scan → knowledge brain → learn (playlists, quizzes, Blueprint map). Offline-first; no account
+and no required LLM. Public GitHub URLs analyze on Cloudflare Workers.
+
+Source: [acsavenhq/repo-mentor](https://github.com/acsavenhq/repo-mentor)
 
 **[llm-docs-lab](https://llmdocs.acsaven.com/)** answers questions about LLM provider pricing
 and rate limits from a **fixed snapshot of seven documentation pages**, never the live web.
