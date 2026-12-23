@@ -11,6 +11,12 @@ Acsaven earns it by design.
 
 We’re an independent software studio founded by **Samson PG**. We build privacy-first tools — free Try utilities that run in your browser so your files don’t need to leave your device to be useful. Focused products. Clear jobs. No dark patterns.
 
+<p align="center">
+  <a href="https://youtu.be/8vga69rlfL4"><img src="https://acsaven.com/brand/video/acsaven-intro.webp" width="560" alt="Watch the 20-second Acsaven intro on YouTube" /></a>
+  <br />
+  <sub>Our 20-second channel intro. Watch it on <a href="https://youtu.be/8vga69rlfL4">YouTube</a> or <a href="https://acsaven.com/watch/intro/">acsaven.com</a>.</sub>
+</p>
+
 ## The Try family
 
 | Product | Job | Site | GitHub |
